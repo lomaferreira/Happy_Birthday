@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Feliz Aniversário 🎉</title>
+
 <style>
 body {
   margin: 0;
@@ -15,33 +16,89 @@ body {
                 color: white;
                   text-align: center;
                   }
-                  button {
-                    padding: 15px 25px;
-                      font-size: 18px;
-                        border: none;
-                          border-radius: 10px;
-                            cursor: pointer;
-                            }
-                            </style>
-                            </head>
-                            <body>
 
-                            <div>
-                              <h1>🎂 Feliz Aniversário! 🎉</h1>
-                                <p>Clique no botão 👇</p>
-                                  <button onclick="surpresa()">Abrir surpresa 🎁</button>
-                                    <p id="msg"></p>
-                                    </div>
+                  .container {
+                    max-width: 90%;
+                    }
 
-                                    <script>
-                                    function surpresa() {
-                                      document.getElementById("msg").innerHTML =
-                                          "Que seu dia seja incrível, cheio de alegria, amor e bolo! 🎂💖";
-                                            document.body.style.background =
-                                                "linear-gradient(135deg, #00c6ff, #0072ff)";
-                                                }
-                                                </script>
+                    h1 {
+                      font-size: 2.2em;
+                      }
 
-                                                </body>
-                                                </html>
-                                                
+                      .big {
+                        font-size: 3em;
+                          font-weight: bold;
+                          }
+
+                          button {
+                            padding: 15px 25px;
+                              font-size: 18px;
+                                border: none;
+                                  border-radius: 10px;
+                                    cursor: pointer;
+                                      margin: 10px;
+                                      }
+                                      </style>
+                                      </head>
+
+                                      <body>
+
+                                      <div class="container" id="tela">
+                                        <h1>Você é o Gui?</h1>
+                                          <button onclick="guiSim()">Sim</button>
+                                            <button onclick="guiNao()">Não</button>
+                                            </div>
+
+                                            <script>
+                                            function guiNao() {
+                                              document.getElementById("tela").innerHTML = `
+                                                  <div class="big">GRANDE MENTIROSO 😤</div>
+                                                    `;
+                                                      setTimeout(() => location.reload(), 2000);
+                                                      }
+
+                                                      function guiSim() {
+                                                        document.getElementById("tela").innerHTML = `
+                                                            <h1>Hoje é o seu aniversário?</h1>
+                                                                <button onclick="anivSim()">Sim</button>
+                                                                    <button onclick="anivNao()">Não</button>
+                                                                      `;
+                                                                      }
+
+                                                                      function anivNao() {
+                                                                        document.getElementById("tela").innerHTML += `
+                                                                            <p class="big">Tentando mentir a idade, querido? 😏</p>
+                                                                              `;
+                                                                              }
+
+                                                                              function anivSim() {
+                                                                                document.getElementById("tela").innerHTML = `
+                                                                                    <h1>Você está feliz?</h1>
+                                                                                        <button onclick="felizSim()">Sim</button>
+                                                                                            <button onclick="felizNao()">Não</button>
+                                                                                              `;
+                                                                                              }
+
+                                                                                              function felizNao() {
+                                                                                                document.getElementById("tela").innerHTML += `
+                                                                                                    <p class="big">Pois fique 😌</p>
+                                                                                                      `;
+                                                                                                      }
+
+                                                                                                      function felizSim() {
+                                                                                                        document.getElementById("tela").innerHTML = `
+                                                                                                            <h1 class="big">🎉 Feliz aniversário Guizinho!!!!! 🎂</h1>
+                                                                                                          
+                                                                                                                    <div style="width:300px;height:200px;border:3px dashed white;
+                                                                                                                                    display:flex;align-items:center;justify-content:center;
+                                                                                                                                                    margin:20px auto;">
+                                                                                                                                                          <img src="gui.jpg" width="300">
+                                                                                                                                                        
+                                                                                                                                                              </div>
+                                                                                                                                                                `;
+                                                                                                                                                                }
+                                                                                                                                                                </script>
+
+                                                                                                                                                                </body>
+                                                                                                                                                                </html>
+                                                                                                                                                                
